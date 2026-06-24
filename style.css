@@ -1,0 +1,32 @@
+.navbar {
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+.coffee-link {
+    color: #000000;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.coffee-link:hover {
+    color: #0d0303;
+}
+
+.coffee-carousel {
+    width: 70%;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+.coffee-carousel {
+    width: 70%;
+}
+
+@media (max-width: 768px) {
+    .coffee-carousel {
+        width: 95%;
+    }
+}
